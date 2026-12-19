@@ -2,6 +2,16 @@
 
 PRISM helps Indian school and college students and their parents compare careers against the student's interests, family priorities and education budget.
 
+## Try the live demo
+
+[Open PRISM](https://prism-engine-3d2t.onrender.com). The first visit after a period of inactivity can take a minute while the free server starts.
+
+1. Under **Try a demo family**, select **Ananya**.
+2. Compare two careers and open the score breakdown for each.
+3. Select **Try a what-if** and lower the education budget from ₹5 lakh to ₹3 lakh. Check what changes in the rankings.
+
+[Share feedback in GitHub Issues](https://github.com/mahanthdu2007-hue/VIT-ZSH/issues). Tell us what helped you compare the careers, what was unclear, and what you expected at that step. Use the sample family and leave personal or financial details out of public issues.
+
 ![PRISM career recommendations and score breakdown](docs/screenshot.png)
 
 ## What it does
